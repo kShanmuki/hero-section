@@ -1,0 +1,186 @@
+/* ================= RESPONSIVE — TABLET (≤1024px) ================= */
+@media (max-width: 1024px) {
+  .hero {
+    min-height: auto;
+    padding: 48px 0;
+  }
+
+  .hero .container {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .hero-content {
+    flex: none;
+    max-width: 100%;
+    text-align: center;
+    padding-left: 0;
+  }
+
+  .hero-content-inner {
+    min-height: auto;
+  }
+
+  .hero-heading {
+    font-size: 38px;
+  }
+
+  .hero-body {
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-body-secondary {
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-badges {
+    justify-content: center;
+  }
+
+  .hero-cta-group {
+    justify-content: center;
+  }
+
+  .hero-controls {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    flex: none;
+    max-width: 62%;
+    width: 62%;
+    min-height: auto;
+    padding: 0;
+  }
+
+  .hero-arrow-prev {
+    left: 0;
+  }
+
+  .hero-arrow-next {
+    right: 0;
+  }
+}
+
+/* ================= RESPONSIVE — SMALL TABLET (≤768px) ================= */
+@media (max-width: 768px) {
+  .hero {
+    padding: 40px 0;
+  }
+
+  .hero .container {
+    gap: 32px;
+  }
+
+  .hero-heading {
+    font-size: 34px;
+  }
+
+  .hero-visual {
+    max-width: 75%;
+    width: 75%;
+  }
+
+  .hero-phone-wrapper {
+    height: 480px;
+  }
+}
+
+/* ================= RESPONSIVE — MOBILE (≤640px) ================= */
+@media (max-width: 640px) {
+  .hero {
+    padding: 32px 0;
+  }
+
+  .hero-content-inner {
+    height: auto;
+    min-height: 340px;
+  }
+
+  .hero-eyebrow {
+    font-size: 11px;
+    margin-bottom: 12px;
+  }
+
+  .hero-heading {
+    font-size: 28px;
+    line-height: 1.12;
+    margin-bottom: 14px;
+  }
+
+  .hero-body {
+    font-size: 15px;
+  }
+
+  .hero-body-secondary {
+    font-size: 14px;
+  }
+
+  .hero-bullets li {
+    font-size: 15px;
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .hero-btn-primary {
+    width: 100%;
+    padding: 14px 24px;
+    font-size: 15px;
+  }
+
+  .hero-btn-secondary {
+    width: 100%;
+    padding: 12px 20px;
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .hero-visual {
+    max-width: 78%;
+    width: 78%;
+  }
+
+  .hero-phone-wrapper {
+    height: 420px;
+    margin-bottom: -40px;
+  }
+
+  .hero-arrow {
+    width: 40px;
+    height: 40px;
+  }
+
+  .hero-arrow svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .hero-arrow-prev {
+    left: -8px;
+  }
+
+  .hero-arrow-next {
+    right: -8px;
+  }
+
+  .hero-progress {
+    width: 80px;
+  }
+
+  .hero-dot {
+    width: 8px;
+    height: 8px;
+  }
+
+  .hero-dots {
+    gap: 8px;
+  }
+}

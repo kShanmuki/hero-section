@@ -1,0 +1,2475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account Origination Solutions for Banks & Credit Unions | Nueve Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+<style>
+/* ================= SOURCE CODE SECTIONS ================= */
+.numbers-section {
+  background: #ffffff;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.numbers-title {
+  font-size: 38px;
+  line-height: 1.7;
+  font-weight: 500;
+  color: #1f2937;
+  margin-bottom: 40px;
+  margin-top: 0px;
+}
+
+.numbers-card {
+  background: #F1F8FB;
+  border-radius: 16px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  overflow: hidden;
+}
+
+.number-item {
+  padding: 32px 24px;
+  border-right: 1px solid #e5e7eb;
+}
+
+.number-item:last-child {
+  border-right: none;
+}
+
+.number-item h3 {
+  font-size: 28px;
+  color: #2E78D6;
+  margin: 0px;
+  font-weight: 600;
+}
+
+.number-item h3 span {
+  font-size: 20px;
+  margin-left: 4px;
+  font-weight: 600;
+}
+
+.number-item .label {
+  font-size: 20px;
+  color: #2E78D6;
+  font-weight: 500;
+  margin: 0px;
+}
+
+.number-item .desc {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #000000;
+}
+
+.features {
+  text-align: left;
+  background-color: #F1F8FB;
+}
+
+.features-title {
+  font-size: 36px;
+  margin: 0px;
+  font-weight: 500;
+}
+
+.features-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.features-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.feature-item {
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+  padding: 0;
+  transition: all 0.3s ease;
+}
+
+.feature-item.active {
+  background: #ffffff;
+  border-color: #2E78D6;
+}
+
+.feature-trigger {
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: #ffffff;
+  padding: 18px 20px;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: 500;
+  color: #111827;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: inherit;
+}
+
+.feature-item.active .feature-trigger {
+  background: #2E78D6;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.feature-trigger::before {
+  content: attr(data-number);
+  font-weight: 600;
+}
+
+.feature-content {
+  display: none;
+  padding: 18px 20px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #000000;
+  background: #f9fafb;
+}
+
+.feature-item.active .feature-content {
+  display: block;
+}
+
+.feature-item:not(.active):hover .feature-trigger {
+  background-color: rgba(46, 120, 214, 0.12) !important;
+  color: #111827 !important;
+}
+
+.feature-content ul {
+  padding-left: 18px;
+  margin-top: 10px;
+}
+
+.feature-content li {
+  margin-bottom: 6px;
+}
+
+.feature-visual {
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-visual img {
+  width: 100%;
+  height: 100%;
+  flex: 1;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+  border: 2px solid #2E78D6;
+}
+
+.benefits.new-style {
+  background: #ffffff;
+  padding: 60px 0;
+}
+
+.benefits.new-style .benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.benefits.new-style .benefit-card {
+  background: #F1F8FB;
+  padding: 30px;
+  border-radius: 18px;
+  transition: 0.3s ease;
+}
+
+.benefits.new-style .benefit-card:hover {
+  transform: translateY(-4px);
+}
+
+.benefit-icon-box {
+  width: 60px;
+  height: 60px;
+  background: #ffffff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+}
+
+.benefit-icon-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 0;
+}
+
+.benefit-icon-box-partners {
+  width: 60px;
+  height: 60px;
+  background: #ffffff;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.benefit-icon-box-partners img {
+  width: 60px;
+  height: 60px;
+}
+
+.benefits.new-style h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.benefits.new-style p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #4b5563;
+}
+
+.integrations-section {
+  background: #F1F8FB;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.integration-title {
+  font-size: 38px;
+  font-weight: 500;
+  color: #1f2a44;
+  margin-top: 0px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.integration-desc {
+  text-align: center;
+  font-size: 18px;
+  color: #6b7280;
+  max-width: 600px;
+  margin: 0 auto 40px;
+}
+
+.integration-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.integration-card {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 16px;
+  text-align: left;
+  transition: 0.3s ease;
+}
+
+.integration-card:hover {
+  transform: translateY(-4px);
+}
+
+.integration-card h3 {
+  font-size: 20px;
+  margin: 14px 0 8px;
+  color: #1f2937;
+}
+
+.integration-card p {
+  font-size: 18px;
+  color: #6b7280;
+  line-height: 1.7;
+}
+
+.final-cta {
+  background: rgba(46, 120, 214, 0.05);
+  text-align: center;
+}
+
+.final-cta h2 {
+  font-size: 38px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.final-cta p {
+  max-width: 700px;
+  margin: 0 auto 30px auto;
+  font-size: 18px;
+}
+
+/* ================= PARTNER LOGOS ================= */
+.partners-section {
+  background: #ffffff;
+  padding: 56px 0;
+}
+
+.partners-container {
+  width: 90%;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.partners-eyebrow {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #64748B;
+  text-align: center;
+  margin: 0 0 42px;
+}
+
+.partners-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  align-items: stretch;
+  justify-items: center;
+}
+
+.partner-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  min-height: 64px;
+  padding: 12px 6px;
+  border-right: 1px solid #E5E7EB;
+}
+
+.partner-logo:last-child {
+  border-right: none;
+}
+
+.partner-logo img {
+  width: auto;
+  max-width: 100%;
+  display: block;
+  object-fit: contain;
+}
+
+.partner-logo:nth-child(1) img {
+  height: 48px;
+}
+
+.partner-logo:nth-child(2) img {
+  height: 45px;
+}
+
+.partner-logo:nth-child(3) img {
+  height: 53px;
+}
+
+.partner-logo:nth-child(4) img {
+  height: 38px;
+}
+
+.partner-logo:nth-child(5) img {
+  height: 40px;
+}
+
+.partner-logo:nth-child(6) img {
+  height: 58px;
+}
+
+.partner-logo:nth-child(7) img {
+  height: 58px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:992px) {
+  .partners-row {
+    grid-template-columns: repeat(4, 1fr);
+    row-gap: 32px;
+  }
+
+  .partner-logo {
+    border-right: 1px solid #E5E7EB;
+  }
+
+  .partner-logo:nth-child(4n) {
+    border-right: none;
+  }
+
+  .partner-logo:last-child {
+    border-right: none;
+  }
+
+  .features-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .features-title {
+    text-align: left;
+  }
+
+  .numbers-card {
+    grid-template-columns: 1fr;
+  }
+
+  .number-item {
+    border-right: none;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .number-item:last-child {
+    border-bottom: none;
+  }
+
+  .benefits.new-style .benefit-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .integration-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .feature-visual {
+    height: auto !important;
+    margin-top: 20px;
+  }
+
+  #featureVisualImage {
+    width: 100% !important;
+    height: auto !important;
+  }
+}
+
+@media(max-width:640px) {
+  .partners-section {
+    padding: 40px 0;
+  }
+
+  .partners-eyebrow {
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 32px;
+  }
+
+  .partners-row {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 28px;
+  }
+
+  .partner-logo {
+    height: auto;
+    min-height: 52px;
+  }
+
+  .partner-logo:nth-child(4n) {
+    border-right: 1px solid #E5E7EB;
+  }
+
+  .partner-logo:nth-child(even) {
+    border-right: none;
+  }
+
+  .partner-logo:last-child {
+    border-right: none;
+  }
+
+  .partner-logo:nth-child(1) img,
+  .partner-logo:nth-child(2) img,
+  .partner-logo:nth-child(3) img,
+  .partner-logo:nth-child(4) img {
+    height: 40px;
+  }
+
+  .partner-logo:nth-child(5) img {
+    height: 40px;
+  }
+
+  .partner-logo:nth-child(6) img {
+    height: 40px;
+  }
+
+  .partner-logo:nth-child(7) img {
+    height: 40px;
+  }
+
+  .numbers-section,
+  .features,
+  .benefits.new-style {
+    padding: 40px 0;
+  }
+
+  .integrations-section {
+    padding: 48px 0;
+  }
+
+  .numbers-title,
+  .integration-title,
+  .final-cta h2 {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+
+  .features-title {
+    font-size: 26px;
+  }
+
+  .number-item {
+    padding: 24px 20px;
+  }
+
+  .number-item h3 {
+    font-size: 24px;
+  }
+
+  .number-item .label {
+    font-size: 18px;
+  }
+
+  .number-item .desc,
+  .integration-card p,
+  .benefits.new-style p {
+    font-size: 16px;
+  }
+
+  .benefits.new-style .benefit-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .integration-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .integration-desc {
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+
+  .feature-trigger {
+    font-size: 17px;
+    padding: 16px;
+  }
+
+  .feature-content {
+    font-size: 16px;
+  }
+
+  .final-cta p {
+    font-size: 16px;
+  }
+}
+
+/* ================= FOOTER DIVIDER ================= */
+.footer-divider {
+  width: 100%;
+  height: 95px;
+  background: #2E78D6;
+  border: none;
+  margin: 0;
+}
+
+/* ================= FOOTER ================= */
+.site-footer {
+  background: #FFFFFF;
+  color: #1F2937;
+  padding: 60px 0 0;
+}
+
+.site-footer .container {
+  max-width: 1320px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1fr;
+  gap: 80px;
+}
+
+.footer-col h4 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 20px;
+  letter-spacing: normal;
+}
+
+.footer-logo {
+  display: block;
+  margin-bottom: 24px;
+}
+
+.footer-logo img {
+  width: 150px;
+  height: auto;
+  display: block;
+}
+
+.linkedin-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #FFFFFF;
+  color: #1F2937;
+  padding: 11px 24px;
+  border-radius: 12px;
+  border: 1px solid #D9DEE7;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.linkedin-btn:hover {
+  border-color: #0A66C2;
+  box-shadow: 0 2px 8px rgba(10,102,194,0.12);
+}
+
+.linkedin-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: #0A66C2;
+  flex-shrink: 0;
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 16px;
+  color: #1F2937;
+  line-height: 1.5;
+}
+
+.footer-contact-item svg {
+  width: 20px;
+  height: 20px;
+  fill: #6B7280;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.footer-contact-item a {
+  color: #1F2937;
+  text-decoration: none;
+}
+
+.footer-contact-item a:hover {
+  color: #2E78D6;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: #1F2937;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: #2E78D6;
+}
+
+/* ================= COPYRIGHT BAR ================= */
+.copyright-bar {
+  background: #EAF4FF;
+  padding: 22px 0;
+  margin-top: 48px;
+  text-align: center;
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.copyright-bar .container {
+  max-width: 1320px;
+}
+
+.copyright-bar p {
+  font-size: 16px;
+  color: #475569;
+  margin: 0;
+}
+
+/* ================= SCROLL TO TOP ================= */
+.scroll-to-top {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: none;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+  z-index: 999;
+  transform: translateY(12px);
+}
+
+.scroll-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.scroll-to-top:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.18);
+}
+
+.scroll-to-top svg {
+  width: 22px;
+  height: 22px;
+  stroke: #2E78D6;
+  stroke-width: 2.5;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ================= FOOTER RESPONSIVE ================= */
+@media (max-width: 992px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .footer-col h4 {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+
+  .footer-links a {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    text-align: center;
+  }
+
+  .footer-col h4 {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+
+  .footer-links a {
+    font-size: 15px;
+  }
+
+  .footer-links li {
+    margin-bottom: 10px;
+  }
+
+  .footer-contact-item {
+    justify-content: center;
+  }
+
+  .footer-logo img {
+    margin: 0 auto;
+  }
+
+  .linkedin-btn {
+    margin: 0 auto;
+  }
+}
+
+/* ================= UPLOADED v5 SECTIONS (below hero) ================= */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+section { padding: 60px 0; }
+
+.cta-group {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 16px;
+  align-items: center;
+}
+.btn-primary {
+  background: #3a529c;
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 40px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn-primary:hover { background: #2c3f7d; }
+.btn-secondary {
+  color: #3a529c;
+  font-weight: 600;
+  padding: 14px 8px;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s;
+}
+.btn-secondary:hover { border-bottom-color: #3a529c; }
+
+/* ================= TRUST ROW ================= */
+.trust-row {
+  background: #ffffff;
+  padding: 48px 0;
+  border-bottom: 1px solid #eef2f7;
+}
+.trust-row .trust-label {
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  margin: 0 0 28px;
+}
+.trust-row .trust-logos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  row-gap: 24px;
+}
+.trust-row .trust-logos img {
+  height: 60px;
+  width: auto;
+  max-width: 150px;
+  object-fit: contain;
+  opacity: 0.85;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  flex-shrink: 1;
+}
+.trust-row .trust-logos img:not(:last-child) {
+  padding-right: 22px;
+  margin-right: 6px;
+  border-right: 1px solid #d1d5db;
+}
+.trust-row .trust-logos img:hover {
+  opacity: 1;
+  transform: translateY(-2px);
+}
+
+/* ================= SECTION TITLES ================= */
+.section-eyebrow {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #6b7280;
+  margin-bottom: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  text-align: center;
+}
+.section-title {
+  font-size: 38px;
+  font-weight: 500;
+  color: #1f2a44;
+  margin: 0 0 12px;
+  text-align: center;
+  line-height: 1.25;
+}
+.section-desc {
+  text-align: center;
+  font-size: 18px;
+  color: #6b7280;
+  margin: 0 auto 40px;
+  line-height: 1.7;
+  max-width: 780px;
+}
+
+/* ================= PROBLEM ================= */
+.problem-section { background: #F1F8FB; padding: 80px 0; }
+.problem-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+.problem-copy h2 {
+  font-size: 34px;
+  font-weight: 500;
+  color: #111827;
+  margin: 0 0 20px;
+  line-height: 1.3;
+}
+.problem-copy p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #374151;
+  margin: 0 0 16px;
+}
+.problem-copy .pull {
+  font-size: 20px;
+  font-weight: 500;
+  color: #22315f;
+  margin-top: 24px;
+}
+.problem-copy .pull strong { color: #3A529C; }
+.problem-visual {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 32px 28px;
+}
+.flow-diagram { display: flex; flex-direction: column; gap: 24px; }
+.flow-row { display: flex; flex-direction: column; gap: 8px; }
+.flow-row .flow-label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #94a3b8;
+}
+.flow-row.today .flow-label { color: #dc2626; }
+.flow-row.nueve .flow-label { color: #059669; }
+.flow-steps { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.flow-step {
+  background: #F1F8FB;
+  color: #22315f;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.flow-row.today .flow-step { background: #fef2f2; color: #7f1d1d; }
+.flow-row.nueve .flow-step { background: #ecfdf5; color: #065f46; }
+.flow-arrow { color: #94a3b8; font-weight: 700; }
+
+/* ================= CARD GRID (reusable) ================= */
+.card-section { padding: 80px 0; }
+.card-section.alt { background: #F1F8FB; }
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.card {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 16px;
+  text-align: left;
+  transition: 0.3s ease;
+}
+.card:hover { transform: translateY(-4px); }
+.card .card-icon {
+  width: 44px; height: 44px;
+  border-radius: 10px;
+  background: #F1F8FB;
+  color: #3A529C;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 14px;
+}
+.card h3 {
+  font-size: 19px;
+  margin: 0 0 8px;
+  color: #1f2937;
+  font-weight: 600;
+}
+.card p {
+  font-size: 16px;
+  color: #4b5563;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* ================= OMNI JOURNEY ================= */
+.omni-journey {
+  margin: 0 auto;
+  max-width: 1000px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px 32px;
+}
+.omni-track {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  position: relative;
+}
+.omni-track::before {
+  content: "";
+  position: absolute;
+  top: 32px;
+  left: 8%;
+  right: 8%;
+  height: 2px;
+  background: #3A529C;
+  opacity: 0.25;
+  z-index: 1;
+}
+.omni-node { position: relative; z-index: 2; text-align: center; }
+.omni-node .node-icon {
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  background: #F1F8FB;
+  border: 2px solid #3A529C;
+  color: #3A529C;
+  margin: 0 auto 16px;
+  display: flex; align-items: center; justify-content: center;
+}
+.omni-node h4 {
+  font-size: 16px;
+  margin: 0 0 6px;
+  color: #111827;
+  font-weight: 600;
+}
+.omni-node p {
+  font-size: 14px;
+  line-height: 1.55;
+  color: #4b5563;
+  margin: 0;
+}
+.omni-node .app-id {
+  display: inline-block;
+  margin-top: 10px;
+  font-family: 'SFMono-Regular', Consolas, monospace;
+  font-size: 11px;
+  color: #6b7280;
+  background: #f8fafc;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+.omni-callout {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+.omni-callout div { font-size: 15px; color: #22315f; }
+.omni-callout strong { color: #3A529C; }
+
+/* ================= Q2 ARCHITECTURE ================= */
+.q2-arch {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px 32px;
+  margin: 0 auto 40px;
+  max-width: 1000px;
+}
+.arch-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+.arch-col h4 {
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #6b7280;
+  margin: 0 0 16px;
+  text-align: center;
+}
+.arch-box {
+  border: 2px dashed #cbd5e1;
+  border-radius: 14px;
+  padding: 24px 20px;
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  position: relative;
+}
+.arch-box.q2-shell { border-color: #3A529C; border-style: solid; background: #F1F8FB; }
+.arch-shell-label {
+  position: absolute;
+  top: -12px;
+  left: 20px;
+  background: #ffffff;
+  padding: 2px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #3A529C;
+}
+.arch-external-pill,
+.arch-internal-pill {
+  background: #ffffff;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+  font-weight: 500;
+  color: #4b5563;
+}
+.arch-external-pill.dim { opacity: 0.6; }
+.arch-internal-pill.nueve {
+  background: #3A529C;
+  color: #fff;
+  border-color: #3A529C;
+  font-weight: 600;
+}
+.arch-arrow { color: #94a3b8; font-size: 20px; }
+
+/* ================= INTEGRATIONS ================= */
+.integrations-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+}
+.integration-card {
+  background: #ffffff;
+  padding: 24px 22px;
+  border-radius: 16px;
+  text-align: left;
+}
+.integration-card .card-icon {
+  width: 44px; height: 44px;
+  border-radius: 10px;
+  background: #F1F8FB;
+  color: #3A529C;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 14px;
+}
+.integration-card h3 {
+  font-size: 17px;
+  color: #1f2937;
+  margin: 0 0 8px;
+  font-weight: 600;
+}
+.integration-card .outcome {
+  font-size: 14px;
+  color: #4b5563;
+  line-height: 1.6;
+  margin: 0 0 14px;
+}
+.vendor-tag {
+  display: inline-block;
+  background: #F1F8FB;
+  color: #3A529C;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+  margin-right: 5px;
+  margin-bottom: 5px;
+}
+.vendor-tag.muted { background: #f3f4f6; color: #6b7280; }
+
+/* ================= CONSUMER + BUSINESS ================= */
+.cb-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+.cb-panel {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 36px 32px;
+  border: 1px solid #e5e7eb;
+}
+.cb-panel.biz { border-color: #3A529C; }
+.cb-label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #6b7280;
+  margin: 0 0 8px;
+}
+.cb-panel.biz .cb-label { color: #3A529C; }
+.cb-panel h3 {
+  font-size: 22px;
+  color: #111827;
+  margin: 0 0 20px;
+  font-weight: 600;
+}
+.cb-steps { list-style: none; padding: 0; margin: 0; }
+.cb-steps li {
+  display: flex;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 15px;
+  color: #374151;
+  line-height: 1.5;
+  align-items: center;
+}
+.cb-steps li:last-child { border-bottom: none; }
+.cb-steps li.highlight { color: #22315f; font-weight: 500; }
+.cb-steps .step-dot {
+  flex-shrink: 0;
+  width: 20px; height: 20px;
+  border-radius: 50%;
+  background: #F1F8FB;
+  color: #3A529C;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+}
+.cb-steps li.highlight .step-dot { background: #3A529C; color: #ffffff; }
+.biz-extras {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+}
+.biz-extras h4 {
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #6b7280;
+  margin: 0 0 10px;
+  font-weight: 600;
+}
+.biz-extras .biz-tag {
+  display: inline-block;
+  background: #F1F8FB;
+  color: #22315f;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin: 4px 4px 0 0;
+}
+
+/* ================= MID CTA ================= */
+.mid-cta {
+  background: linear-gradient(135deg, #3A529C 0%, #2c3f7d 100%);
+  padding: 48px 0;
+}
+.mid-cta .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+.mid-cta h2 {
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 500;
+  margin: 0;
+  line-height: 1.4;
+  max-width: 640px;
+}
+.mid-cta .btn-primary { background: #ffffff; color: #3A529C; }
+.mid-cta .btn-primary:hover { background: #e6ecf5; }
+.mid-cta .btn-secondary { color: #ffffff; border-bottom-color: transparent; }
+.mid-cta .btn-secondary:hover { border-bottom-color: #ffffff; }
+
+/* ================= BACK OFFICE ================= */
+.backoffice-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+.backoffice-copy h2 {
+  font-size: 34px;
+  color: #111827;
+  margin: 0 0 16px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+.backoffice-copy p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #4b5563;
+  margin: 0 0 20px;
+}
+.bo-features { list-style: none; padding: 0; margin: 0; }
+.bo-features li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 8px 0;
+  font-size: 15px;
+  color: #22315f;
+}
+.bo-features .bo-check {
+  flex-shrink: 0;
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: #F1F8FB;
+  color: #3A529C;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700;
+  font-size: 13px;
+  margin-top: 1px;
+}
+.backoffice-visual {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 8px 24px rgba(58, 82, 156, 0.08);
+}
+.bo-mock {
+  background: #F1F8FB;
+  border-radius: 12px;
+  padding: 20px;
+}
+.bo-mock-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+.bo-mock-title { font-size: 14px; font-weight: 600; color: #22315f; }
+.bo-mock-badge {
+  background: #3A529C;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 6px;
+}
+.bo-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto auto;
+  gap: 12px;
+  padding: 10px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #374151;
+  align-items: center;
+}
+.bo-row:nth-child(odd) { background: #ffffff; }
+.bo-row .bo-channel {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+.bo-channel.mobile { background: #fef3c7; color: #92400e; }
+.bo-channel.branch { background: #dbeafe; color: #1e40af; }
+.bo-channel.call { background: #d1fae5; color: #065f46; }
+.bo-status {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+.bo-status.pending { background: #fef3c7; color: #92400e; }
+.bo-status.review { background: #fee2e2; color: #991b1b; }
+.bo-status.approved { background: #d1fae5; color: #065f46; }
+
+/* ================= ENTERPRISE-READY (Security + Implementation merged) ================= */
+.ent-block {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px 32px;
+  margin-bottom: 24px;
+}
+.ent-block:last-child { margin-bottom: 0; }
+.ent-block h3 {
+  font-size: 22px;
+  color: #111827;
+  margin: 0 0 6px;
+  font-weight: 600;
+}
+.ent-block .ent-sub {
+  font-size: 15px;
+  color: #6b7280;
+  margin: 0 0 24px;
+}
+.security-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.security-card {
+  background: #F1F8FB;
+  border-radius: 12px;
+  padding: 20px 16px;
+  text-align: center;
+}
+.security-card .sec-icon {
+  width: 40px; height: 40px;
+  margin: 0 auto 10px;
+  color: #3A529C;
+  display: flex; align-items: center; justify-content: center;
+}
+.security-card h4 {
+  font-size: 14px;
+  margin: 0 0 4px;
+  color: #111827;
+  font-weight: 600;
+}
+.security-card p {
+  font-size: 12px;
+  color: #6b7280;
+  line-height: 1.5;
+  margin: 0;
+}
+.timeline-track {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  position: relative;
+}
+.timeline-track::before {
+  content: "";
+  position: absolute;
+  top: 32px;
+  left: 8%;
+  right: 8%;
+  height: 2px;
+  background: #F1F8FB;
+  z-index: 1;
+}
+.timeline-node { position: relative; text-align: center; z-index: 2; }
+.timeline-week {
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 3px solid #3A529C;
+  color: #3A529C;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 1.1;
+  margin: 0 auto 12px;
+  display: flex; align-items: center; justify-content: center;
+  flex-direction: column;
+}
+.timeline-week span { font-size: 16px; }
+.timeline-node h4 {
+  font-size: 14px;
+  color: #111827;
+  margin: 0 0 4px;
+  font-weight: 600;
+}
+.timeline-node p {
+  font-size: 12px;
+  color: #6b7280;
+  line-height: 1.5;
+  margin: 0;
+}
+.ent-footnote {
+  text-align: center;
+  font-size: 13px;
+  color: #6b7280;
+  margin-top: 20px;
+}
+
+/* ================= FAQ ================= */
+.faq-section { background: #F1F8FB; }
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.faq-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+  transition: background 0.3s ease;
+}
+.faq-item.open { background: #F1F8FB; }
+.faq-trigger {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-size: 18px;
+  font-weight: 500;
+  color: #111827;
+  line-height: 1.5;
+}
+.faq-icon { flex-shrink: 0; font-size: 22px; color: #3A529C; margin-left: 20px; }
+.faq-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.3s ease;
+  padding: 0 24px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #374151;
+}
+.faq-item.open .faq-body { max-height: 500px; padding: 0 24px 22px; }
+
+/* ================= PROOF / BE FIRST ================= */
+.case-section { background: #ffffff; }
+.case-layout {
+  display: grid;
+  grid-template-columns: 560px minmax(0, 1fr);
+  gap: 44px;
+  align-items: start;
+}
+.case-left {
+  background: #F1F8FB;
+  border-radius: 20px;
+  padding: 44px 40px;
+  display: flex;
+  flex-direction: column;
+  min-height: 400px;
+}
+.case-left h3 {
+  font-size: 34px;
+  line-height: 1.2;
+  color: #22315f;
+  font-weight: 500;
+  margin: 0 0 20px;
+}
+.case-left p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #27323f;
+  margin: 0 0 16px;
+}
+.case-btn {
+  margin-top: auto;
+  padding: 16px 28px;
+  border-radius: 32px;
+  background: #3A529C;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+}
+.case-btn:hover { background: #2c3f7d; }
+.case-right { padding-top: 12px; }
+.case-right h3 {
+  font-size: 22px;
+  color: #111827;
+  margin: 0 0 12px;
+  font-weight: 600;
+}
+.case-right .case-lead {
+  font-size: 16px;
+  line-height: 1.65;
+  color: #4b5563;
+  margin: 0 0 18px;
+}
+.case-points { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.case-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #2a323f;
+}
+.case-tick {
+  flex-shrink: 0;
+  width: 26px; height: 26px;
+  border-radius: 50%;
+  background: #F1F8FB;
+  color: #3A529C;
+  font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* ================= FINAL CTA ================= */
+.final-cta {
+  background: #F1F8FB;
+  text-align: center;
+  padding: 80px 0;
+}
+.final-cta h2 {
+  font-size: 38px;
+  margin: 0 0 16px;
+  font-weight: 500;
+  color: #111827;
+}
+.final-cta p {
+  max-width: 640px;
+  margin: 0 auto 28px;
+  font-size: 17px;
+  color: #4b5563;
+}
+.final-cta .cta-group { justify-content: center; }
+
+/* ================= RESPONSIVE (v5 sections) ================= */
+@media (max-width: 1100px) {
+  .integrations-grid { grid-template-columns: repeat(3, 1fr); }
+  .omni-track { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+  .omni-track::before { display: none; }
+  .security-grid { grid-template-columns: repeat(2, 1fr); }
+  .timeline-track { grid-template-columns: repeat(2, 1fr); }
+  .timeline-track::before { display: none; }
+}
+
+@media (max-width: 992px) {
+  .card-grid, .integrations-grid,
+  .cb-grid, .arch-grid, .problem-grid, .backoffice-grid,
+  .security-grid, .timeline-track {
+    grid-template-columns: 1fr;
+  }
+  .omni-track { grid-template-columns: 1fr; }
+  .case-layout { grid-template-columns: 1fr; }
+  .trust-row .trust-logos { justify-content: center; gap: 20px; row-gap: 20px; }
+  .trust-row .trust-logos img { height: 28px; max-height: 28px; max-width: 110px; }
+  .trust-row .trust-logos img:not(:last-child) {
+    padding-right: 12px;
+    margin-right: 0;
+  }
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Nueve Account Origination",
+      "serviceType": "Digital account opening software for banks and credit unions",
+      "description": "Account origination built natively inside the Q2 Digital Banking Platform. Consumer and business account opening, cross-channel — no redirects, no third-party portals, no re-registration.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Nueve Solutions",
+        "url": "https://nuevesolutions.com/",
+        "telephone": "512-630-0635",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "13706 Research Blvd., Suite 304",
+          "addressLocality": "Austin",
+          "addressRegion": "TX",
+          "postalCode": "78750",
+          "addressCountry": "US"
+        }
+      },
+      "audience": { "@type": "BusinessAudience", "name": "Banks and credit unions on the Q2 Digital Banking Platform" },
+      "url": "https://nuevesolutions.com/account-origination/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nuevesolutions.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Account Origination", "item": "https://nuevesolutions.com/account-origination/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="navbar-container">
+    <a href="/" class="navbar-brand" aria-label="Nueve home">
+      <img src="assets/logo/logo.png" alt="Nueve">
+    </a>
+
+    <div class="nav-links" id="navbarLinks">
+      <div class="nav-item has-dropdown">
+        <button class="nav-link" aria-expanded="false">
+          Products
+          <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="dropdown" role="menu">
+          <a href="#" role="menuitem">Account Origination</a>
+          <a href="#" role="menuitem">Consumer Lending</a>
+          <a href="#" role="menuitem">Business Lending</a>
+          <a href="#" role="menuitem">Digital Banking</a>
+        </div>
+      </div>
+
+      <a href="#" class="nav-link">Solutions</a>
+
+      <a href="#" class="nav-link">Case Studies</a>
+    </div>
+
+    <a href="https://nuevesolutions.com/contact-us/" class="nav-cta">Book a demo</a>
+
+    <button class="navbar-hamburger" id="navbarHamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile drawer -->
+<div class="navbar-overlay" id="navbarOverlay"></div>
+<div class="navbar-drawer" id="navbarDrawer">
+  <div class="nav-item has-dropdown">
+    <button class="nav-link" aria-expanded="false">
+      Products
+      <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="dropdown" role="menu">
+      <a href="#" role="menuitem">Account Origination</a>
+      <a href="#" role="menuitem">Consumer Lending</a>
+      <a href="#" role="menuitem">Business Lending</a>
+      <a href="#" role="menuitem">Digital Banking</a>
+    </div>
+  </div>
+
+  <a href="#" class="nav-link">Solutions</a>
+  <a href="#" class="nav-link">Case Studies</a>
+
+  <a href="https://nuevesolutions.com/contact-us/" class="nav-cta">Book a demo</a>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-content-inner">
+        <div class="hero-slide-text active" data-slide="0">
+          <h1 class="hero-heading"><span>Account Origination</span></h1>
+          <p class="hero-body">Omnichannel account opening</p>
+          <ul class="hero-bullets">
+            <li>Mobile app</li>
+            <li>In Branch</li>
+            <li>Online</li>
+          </ul>
+        </div>
+        <div class="hero-slide-text" data-slide="1">
+          <h1 class="hero-heading"><span>Open new</span><br><span>accounts in minutes</span></h1>
+          <p class="hero-body">Apply, verify, and fund across online, mobile, and branch.</p>
+        </div>
+        <div class="hero-slide-text" data-slide="2">
+          <div class="hero-eyebrow">Push notification reminders</div>
+          <h1 class="hero-heading"><span>Bring applicants</span><br><span>back to finish</span></h1>
+          <p class="hero-body">Automatic push reminders to re-engage applicants who drop off mid-flow to boost completion rate.</p>
+        </div>
+        <div class="hero-slide-text" data-slide="3">
+          <div class="hero-eyebrow">Real-time identity verification</div>
+          <h1 class="hero-heading"><span>Seamless KYC</span><br><span>verification</span></h1>
+          <p class="hero-body">Cut onboarding drop-off with instant, multi-provider ID checks for more reliable onboarding.</p>
+        </div>
+        <div class="hero-slide-text" data-slide="4">
+          <div class="hero-eyebrow">In-Branch Account Opening</div>
+          <h1 class="hero-heading"><span>Open accounts</span><br><span>in branch</span></h1>
+          <p class="hero-body">Staff can guide applicants through the same flow from our back-office dashboard.</p>
+        </div>
+      </div>
+      <div class="hero-cta-group">
+        <a href="https://nuevesolutions.com/contact-us/" class="hero-btn-primary" id="heroBtnPrimary">Book a demo</a>
+        <a href="https://nuevesolutions.com/get-your-institutions-roi-projection/" class="hero-btn-secondary" id="heroBtnSecondary">Get your institution's ROI projection</a>
+      </div>
+      <div class="hero-controls">
+        <div class="hero-dots" id="heroDots">
+          <button class="hero-dot active" data-index="0" aria-label="Go to slide 1"></button>
+          <button class="hero-dot" data-index="1" aria-label="Go to slide 2"></button>
+          <button class="hero-dot" data-index="2" aria-label="Go to slide 3"></button>
+          <button class="hero-dot" data-index="3" aria-label="Go to slide 4"></button>
+          <button class="hero-dot" data-index="4" aria-label="Go to slide 5"></button>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-phone-wrapper">
+        <img src="assets/images/Mokker (3).png" alt="Account Origination" class="active" data-slide="0">
+        <img src="assets/images/Mokker (4).png" alt="Open new accounts in minutes" data-slide="1">
+        <img src="assets/images/Background 2 (2).png" alt="Bring applicants back to finish" data-slide="2">
+        <img src="assets/images/Mokker (7).png" alt="Seamless KYC verification" data-slide="3">
+        <img src="assets/images/Mokker (5) 1.png" alt="Open accounts in branch" class="wide-image" data-slide="4">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. TRUST ROW -->
+<section class="trust-row">
+    <div class="container">
+        <p class="trust-label">Built for Q2 · Extends the tools banks already trust</p>
+        <div class="trust-logos">
+            <img src="https://nuevesolutions.com/wp-content/uploads/2026/07/Persona-removebg-preview.png" alt="Persona">
+            <img src="https://nuevesolutions.com/wp-content/uploads/2026/07/Alloy_Logo-removebg-preview.png" alt="Alloy">
+            <img src="https://nuevesolutions.com/wp-content/uploads/2026/07/Plaid-Logo-removebg-preview.png" alt="Plaid">
+            <img src="https://nuevesolutions.com/wp-content/uploads/2026/07/docusign_logo_black_text_on_white_0-removebg-preview.png" alt="DocuSign">
+            <img src="https://nuevesolutions.com/wp-content/uploads/2026/07/Fiserv_logo.svg-removebg-preview1.png" alt="Fiserv">
+            <img src="https://nuevesolutions.com/wp-content/uploads/2026/07/JKHY_BIG-de60250d-removebg-preview.png" alt="Jack Henry">
+            <img src="https://nuevesolutions.com/wp-content/uploads/2026/07/orig_corelation-logo-400x200-094630-removebg-preview.png" alt="Corelation">
+        </div>
+    </div>
+</section>
+
+<!-- 3. PROBLEM -->
+<section class="problem-section">
+    <div class="container">
+        <div class="problem-grid">
+            <div class="problem-copy">
+                <p class="section-eyebrow" style="text-align:left;">The problem</p>
+                <h2>Account opening still lives outside your digital branch.</h2>
+                <p>
+                    At many Q2 institutions, account opening happens in a separate application — a different look,
+                    a different login, a hand-off to a portal your customers don't recognize.
+                </p>
+                <p>
+                    Every hand-off is a place a customer can quit. And even when they finish, your ops team is left
+                    reconciling two systems that were never built to be one experience.
+                </p>
+                <p class="pull">
+                    Account origination shouldn't feel like a side door.
+                    <br><strong>It should feel like the front door.</strong>
+                </p>
+            </div>
+            <div class="problem-visual">
+                <div class="flow-diagram">
+                    <div class="flow-row today">
+                        <span class="flow-label">Today · The bolt-on pattern</span>
+                        <div class="flow-steps">
+                            <span class="flow-step">Q2 login</span>
+                            <span class="flow-arrow">→</span>
+                            <span class="flow-step">Hand-off</span>
+                            <span class="flow-arrow">→</span>
+                            <span class="flow-step">3rd-party portal</span>
+                            <span class="flow-arrow">→</span>
+                            <span class="flow-step">Re-registration</span>
+                        </div>
+                    </div>
+                    <div class="flow-row nueve">
+                        <span class="flow-label">With Nueve · One journey</span>
+                        <div class="flow-steps">
+                            <span class="flow-step">Q2 login</span>
+                            <span class="flow-arrow">→</span>
+                            <span class="flow-step">Account opening</span>
+                            <span class="flow-arrow">→</span>
+                            <span class="flow-step">Digital banking, live</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 3. OMNICHANNEL -->
+<section id="omnichannel" class="card-section">
+    <div class="container">
+        <p class="section-eyebrow">Omnichannel</p>
+        <h2 class="section-title">Start anywhere. Finish anywhere.</h2>
+        <p class="section-desc">
+            An application shouldn't restart because the channel changed. Nueve is built around one application
+            record — begin on mobile, resume on desktop, get help from a call center agent, finish with a banker
+            in-branch. Everyone sees the same progress.
+        </p>
+
+        <div class="omni-journey">
+            <div class="omni-track">
+                <div class="omni-node">
+                    <div class="node-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12" y2="18"/></svg>
+                    </div>
+                    <h4>Mobile</h4>
+                    <p>Applicant starts on their phone. Push notifications keep them moving.</p>
+                    <span class="app-id">APP-8241 · started</span>
+                </div>
+                <div class="omni-node">
+                    <div class="node-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 20h8"/><path d="M12 18v2"/></svg>
+                    </div>
+                    <h4>Desktop</h4>
+                    <p>They log back in on a laptop. Everything they entered is right there.</p>
+                    <span class="app-id">APP-8241 · resumed</span>
+                </div>
+                <div class="omni-node">
+                    <div class="node-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </div>
+                    <h4>Call center</h4>
+                    <p>They hit a snag. An agent picks up the same record — no re-keying.</p>
+                    <span class="app-id">APP-8241 · agent-assisted</span>
+                </div>
+                <div class="omni-node">
+                    <div class="node-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v3M12 14v3M16 14v3"/></svg>
+                    </div>
+                    <h4>In-branch</h4>
+                    <p>Or they walk in. A banker resumes signer-by-signer, document-by-document.</p>
+                    <span class="app-id">APP-8241 · completed</span>
+                </div>
+            </div>
+            <div class="omni-callout">
+                <div>✓ <strong>One record.</strong> Same application, every channel.</div>
+                <div>✓ <strong>Zero re-keying.</strong> Bankers and agents start where the customer left off.</div>
+                <div>✓ <strong>Push notifications.</strong> Applicants know exactly what happens next.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 4. Q2-NATIVE -->
+<section id="q2-native" class="card-section alt">
+    <div class="container">
+        <p class="section-eyebrow">Built for Q2</p>
+        <h2 class="section-title">Inside Q2. Not next to it.</h2>
+        <p class="section-desc">
+            Many providers describe themselves as "integrated" with Q2. Nueve is built <em>as</em> Q2 — the account
+            opening logic runs inside the Q2 shell your customers already know and your bankers already work in.
+        </p>
+
+        <div class="q2-arch">
+            <div class="arch-grid">
+                <div class="arch-col">
+                    <h4>The bolt-on pattern</h4>
+                    <div class="arch-box">
+                        <span class="arch-external-pill">3rd-party AO portal</span>
+                        <span class="arch-arrow">↓ hand-off</span>
+                        <div class="arch-box q2-shell" style="width:100%; min-height:120px;">
+                            <span class="arch-shell-label">Q2 shell</span>
+                            <span class="arch-external-pill dim">Digital banking (separate)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="arch-col">
+                    <h4>The Nueve pattern</h4>
+                    <div class="arch-box q2-shell">
+                        <span class="arch-shell-label">Q2 shell</span>
+                        <span class="arch-internal-pill nueve">Nueve Account Origination</span>
+                        <span class="arch-arrow">↓ same login, same session</span>
+                        <span class="arch-internal-pill">Digital banking</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-grid">
+            <div class="card">
+                <div class="card-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                </div>
+                <h3>One experience, not three</h3>
+                <p>Online, in-branch, and account opening as one system — one login, one look, one navigation.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+                </div>
+                <h3>An extension, not a replacement</h3>
+                <p>Nueve extends the Q2 platform you've already invested in. No rip-and-replace.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 12 2 2 4-4"/><path d="M21 12c0 4.97-4.03 9-9 9s-9-4.03-9-9 4.03-9 9-9c1.86 0 3.59.57 5.03 1.54"/></svg>
+                </div>
+                <h3>Native, not a connector</h3>
+                <p>Inherits your Q2 branding, theming, and roadmap automatically. No separate design system.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 5. INTEGRATIONS -->
+<section id="integrations" class="card-section">
+    <div class="container">
+        <p class="section-eyebrow">Open integration ecosystem</p>
+        <h2 class="section-title">Extends your stack. Doesn't replace it.</h2>
+        <p class="section-desc">
+            Financial institutions shouldn't have to swap out their existing technology to open accounts. Every
+            category of integration is modular — plug in the vendor you already use, or the one you're moving to.
+        </p>
+
+        <div class="integrations-grid">
+            <div class="integration-card">
+                <div class="card-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                </div>
+                <h3>Identity &amp; KYC</h3>
+                <p class="outcome">Swap your KYC provider without rebuilding the flow. If your fraud posture changes, your platform doesn't.</p>
+                <div>
+                    <span class="vendor-tag">Persona</span>
+                    <span class="vendor-tag">Alloy</span>
+                </div>
+            </div>
+
+            <div class="integration-card">
+                <div class="card-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                </div>
+                <h3>Funding</h3>
+                <p class="outcome">Real-time bank account verification. No manual micro-deposit delays that stall day-one funding.</p>
+                <div><span class="vendor-tag">Plaid</span></div>
+            </div>
+
+            <div class="integration-card">
+                <div class="card-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                </div>
+                <h3>Document management</h3>
+                <p class="outcome">Every document from every channel lands in one auditable record — consumer or business.</p>
+                <div><span class="vendor-tag muted">Document storage</span></div>
+            </div>
+
+            <div class="integration-card">
+                <div class="card-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+                </div>
+                <h3>Core banking</h3>
+                <p class="outcome">Real-time account creation and posting to your core of record. Certified integrations with the major cores.</p>
+                <div>
+                    <span class="vendor-tag">Fiserv</span>
+                    <span class="vendor-tag">Jack Henry</span>
+                    <span class="vendor-tag">Corelation</span>
+                    <span class="vendor-tag muted">+ more</span>
+                </div>
+            </div>
+
+            <div class="integration-card">
+                <div class="card-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.66V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h5.34"/><polygon points="18 2 22 6 12 16 8 16 8 12 18 2"/></svg>
+                </div>
+                <h3>E-signatures</h3>
+                <p class="outcome">Signer-by-signer eSign for consumer disclosures and business signer packages — nothing printed, nothing handed off.</p>
+                <div><span class="vendor-tag">DocuSign</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 6. CONSUMER + BUSINESS -->
+<section id="consumer-business" class="card-section alt">
+    <div class="container">
+        <p class="section-eyebrow">Consumer + business</p>
+        <h2 class="section-title">One platform. Consumer to commercial.</h2>
+        <p class="section-desc">
+            Business onboarding is not a consumer flow with more forms. It brings entity structures, beneficial
+            ownership, multiple signers, and approval routing. Nueve handles both — with the same operational
+            model your staff already uses.
+        </p>
+
+        <div class="cb-grid">
+            <div class="cb-panel">
+                <p class="cb-label">Consumer flow</p>
+                <h3>The everyday customer</h3>
+                <ul class="cb-steps">
+                    <li><span class="step-dot">1</span> Register / authenticate</li>
+                    <li><span class="step-dot">2</span> Select account type</li>
+                    <li><span class="step-dot">3</span> Identity verification (Persona / Alloy)</li>
+                    <li><span class="step-dot">4</span> Fund with Plaid</li>
+                    <li><span class="step-dot">5</span> Sign disclosures</li>
+                    <li><span class="step-dot">6</span> Account live in digital banking</li>
+                </ul>
+            </div>
+
+            <div class="cb-panel biz">
+                <p class="cb-label">Business flow</p>
+                <h3>The business customer</h3>
+                <ul class="cb-steps">
+                    <li><span class="step-dot">1</span> Register / authenticate</li>
+                    <li class="highlight"><span class="step-dot">2</span> Entity type + business details</li>
+                    <li class="highlight"><span class="step-dot">3</span> Beneficial ownership collection</li>
+                    <li class="highlight"><span class="step-dot">4</span> Add signers &amp; joint owners</li>
+                    <li><span class="step-dot">5</span> Identity verification per signer</li>
+                    <li class="highlight"><span class="step-dot">6</span> Configurable approval workflow</li>
+                    <li><span class="step-dot">7</span> eSign signer packages</li>
+                    <li><span class="step-dot">8</span> Business account live</li>
+                </ul>
+                <div class="biz-extras">
+                    <h4>Built-in for business</h4>
+                    <span class="biz-tag">Joint owners</span>
+                    <span class="biz-tag">Business signers</span>
+                    <span class="biz-tag">Beneficial ownership</span>
+                    <span class="biz-tag">Approval routing</span>
+                    <span class="biz-tag">Entity structures</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 7. MID-PAGE CTA -->
+<section class="mid-cta">
+    <div class="container">
+        <h2>See Nueve running inside your Q2 environment. Book a 30-minute walkthrough.</h2>
+        <div class="cta-group">
+            <a href="https://nuevesolutions.com/contact-us/" class="btn-primary">Book a demo</a>
+            <a href="https://nuevesolutions.com/contact-us/" class="btn-secondary">Get the integration overview →</a>
+        </div>
+    </div>
+</section>
+
+<!-- 8. BACK OFFICE -->
+<section class="card-section">
+    <div class="container">
+        <div class="backoffice-grid">
+            <div class="backoffice-copy">
+                <p class="section-eyebrow" style="text-align:left;">Back office</p>
+                <h2>The view your bankers actually work in.</h2>
+                <p>
+                    Every application from every channel flows into one queue. Your ops team resolves flagged
+                    applications, reviews IDV results, and completes signer packages from a single interface —
+                    with the full application history and channel context attached.
+                </p>
+                <ul class="bo-features">
+                    <li><span class="bo-check">✓</span>Unified queue across mobile, desktop, call center, and in-branch</li>
+                    <li><span class="bo-check">✓</span>Full audit trail per application — every action, every timestamp</li>
+                    <li><span class="bo-check">✓</span>Banker-assist mode to complete an application on behalf of a customer</li>
+                    <li><span class="bo-check">✓</span>Configurable approval routing for business accounts</li>
+                    <li><span class="bo-check">✓</span>IDV / KYC decision context inline with the application</li>
+                </ul>
+            </div>
+            <div class="backoffice-visual">
+                <div class="bo-mock">
+                    <div class="bo-mock-header">
+                        <span class="bo-mock-title">Applications queue</span>
+                        <span class="bo-mock-badge">14 pending</span>
+                    </div>
+                    <div class="bo-row"><span>Sarah M. · Consumer checking</span><span class="bo-channel mobile">Mobile</span><span class="bo-status pending">Pending</span><span>2m</span></div>
+                    <div class="bo-row"><span>Alton LLC · Business, 3 signers</span><span class="bo-channel branch">Branch</span><span class="bo-status review">IDV review</span><span>18m</span></div>
+                    <div class="bo-row"><span>Marcus J. · Joint savings</span><span class="bo-channel call">Call</span><span class="bo-status approved">Approved</span><span>1h</span></div>
+                    <div class="bo-row"><span>Weston &amp; Co · Business CD</span><span class="bo-channel mobile">Mobile</span><span class="bo-status pending">Signer 2/3</span><span>3h</span></div>
+                    <div class="bo-row"><span>Priya S. · Consumer checking</span><span class="bo-channel branch">Branch</span><span class="bo-status approved">Approved</span><span>4h</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 9. ENTERPRISE-READY (Security + Implementation merged) -->
+<section class="card-section alt">
+    <div class="container">
+        <p class="section-eyebrow">Enterprise-ready</p>
+        <h2 class="section-title">Built for the compliance bar. Ready to launch in weeks.</h2>
+        <p class="section-desc">Two things banks and credit unions ask about every AO platform they evaluate: is this safe to say yes to, and how long until we're live? Here's how Nueve answers both.</p>
+
+        <div class="ent-block">
+            <h3>Security &amp; compliance</h3>
+            <p class="ent-sub">Engineered against the security, audit, and regulatory obligations financial institutions are held to.</p>
+            <div class="security-grid">
+                <div class="security-card">
+                    <div class="sec-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h4>SOC 2 Type II</h4>
+                    <p>Continuously audited security controls.</p>
+                </div>
+                <div class="security-card">
+                    <div class="sec-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                    </div>
+                    <h4>Encrypted end-to-end</h4>
+                    <p>PII protected at rest and in transit.</p>
+                </div>
+                <div class="security-card">
+                    <div class="sec-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+                    </div>
+                    <h4>Full audit trail</h4>
+                    <p>Every action logged and timestamped.</p>
+                </div>
+                <div class="security-card">
+                    <div class="sec-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    </div>
+                    <h4>Isolated per FI</h4>
+                    <p>Each institution's data logically segmented.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="ent-block">
+            <h3>Typical implementation</h3>
+            <p class="ent-sub">Because Nueve runs inside your Q2 environment, most of the standalone AO deployment complexity disappears. A typical path from kickoff to production:</p>
+            <div class="timeline-track">
+                <div class="timeline-node">
+                    <div class="timeline-week">Weeks<span>1–2</span></div>
+                    <h4>Kickoff &amp; config</h4>
+                    <p>Configuration, brand theming, workflow decisions.</p>
+                </div>
+                <div class="timeline-node">
+                    <div class="timeline-week">Weeks<span>3–4</span></div>
+                    <h4>Integrations</h4>
+                    <p>Core, KYC, funding, eSign wired up.</p>
+                </div>
+                <div class="timeline-node">
+                    <div class="timeline-week">Weeks<span>5–6</span></div>
+                    <h4>UAT</h4>
+                    <p>End-to-end validation with real data.</p>
+                </div>
+                <div class="timeline-node">
+                    <div class="timeline-week">Weeks<span>7–8</span></div>
+                    <h4>Pilot → launch</h4>
+                    <p>Controlled rollout, then GA.</p>
+                </div>
+            </div>
+            <p class="ent-footnote">Timelines vary based on core and integration scope. Typical path, not a guarantee.</p>
+        </div>
+    </div>
+</section>
+
+<!-- 10. FAQ -->
+<section class="faq-section">
+    <div class="container">
+        <p class="section-eyebrow">FAQ</p>
+        <h2 class="section-title">Questions every Q2 institution should ask</h2>
+        <p class="section-desc">The five questions your evaluation team should ask any account opening vendor — and how Nueve answers them.</p>
+
+        <div class="faq-list">
+            <div class="faq-item">
+                <button class="faq-trigger">Does the solution acquire a customer, or just open an account?<span class="faq-icon">+</span></button>
+                <div class="faq-body">
+                    The best experiences combine registration, identity verification, digital banking enrollment, account opening, and initial funding into one journey — so the customer feels like they're joining your institution, not completing paperwork. Nueve is designed around that outcome, not around a form.
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-trigger">How native is the Q2 integration, really?<span class="faq-icon">+</span></button>
+                <div class="faq-body">
+                    Nueve runs inside the Q2 Digital Banking Platform shell. The account-opening flow inherits your Q2 branding, navigation, and login. There is no hand-off to a separately-hosted portal, no second login, and no separate design system for your team to maintain.
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-trigger">Which cores, KYC providers, and funding partners are supported?<span class="faq-icon">+</span></button>
+                <div class="faq-body">
+                    Core: Fiserv, Jack Henry, Corelation, and others. IDV / KYC: Persona and Alloy — your choice, swappable without rebuilding the flow. Funding: Plaid. eSign: DocuSign. If your stack includes a provider not listed, contact us — the integration architecture is modular by design.
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-trigger">Does the platform support business account opening?<span class="faq-icon">+</span></button>
+                <div class="faq-body">
+                    Yes. Consumer and business account opening run on the same platform. The business flow adds entity structure, beneficial ownership collection, business signer management, joint owners, and configurable approval routing — all on the same operational model your staff already uses.
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-trigger">How long is a typical implementation?<span class="faq-icon">+</span></button>
+                <div class="faq-body">
+                    A typical deployment runs 6–8 weeks from kickoff to production: weeks 1–2 configuration, 3–4 integrations, 5–6 UAT, 7–8 pilot to launch. Because Nueve runs inside your existing Q2 environment, you skip most of the digital-banking-stack setup that lengthens standalone AO deployments.
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-trigger">How do existing customers open additional accounts?<span class="faq-icon">+</span></button>
+                <div class="faq-body">
+                    Authenticated customers open additional accounts from inside the digital banking they already use. Data on file pre-populates the application, and redundant identity verification is skipped — they've already proven who they are.
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-trigger">What security and compliance certifications does Nueve hold?<span class="faq-icon">+</span></button>
+                <div class="faq-body">
+                    Nueve is engineered against SOC 2 Type II, encryption at rest and in transit, per-institution data isolation, and full audit logging. Detailed documentation available under NDA on request.
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 11. PROOF / BE FIRST -->
+<section class="case-section card-section">
+    <div class="container">
+        <div class="case-layout">
+            <div class="case-left">
+                <h3>Built on experience, built for what's next.</h3>
+                <p>
+                    We've already built and run account origination inside Q2 — helping existing account holders
+                    open new CDs, savings, and checking accounts without ever leaving digital banking, through
+                    Nueve's Self-Service platform.
+                </p>
+                <p>
+                    Extending that same proven, Q2-native engine to net-new applicants isn't a leap of faith. It's
+                    the next chapter of something we've already shipped.
+                </p>
+                <a href="https://nuevesolutions.com/contact-us/" class="case-btn">Book a demo</a>
+            </div>
+            <div class="case-right">
+                <h3>Be the Q2 FI other Q2 FIs point to.</h3>
+                <p class="case-lead">We're partnering with a small number of Q2 institutions to launch net-new account origination together. Launch partners get:</p>
+                <ul class="case-points">
+                    <li><span class="case-tick">✓</span>Early access to the roadmap — help shape what gets built next</li>
+                    <li><span class="case-tick">✓</span>Hands-on onboarding support from the team building the product</li>
+                    <li><span class="case-tick">✓</span>A direct line to the product team — not a ticket queue</li>
+                    <li><span class="case-tick">✓</span>The full journey inside your existing Q2 environment from day one</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 12. FINAL CTA -->
+<section class="final-cta">
+    <div class="container">
+        <h2>See account opening that never leaves Q2.</h2>
+        <p>A 30-minute walkthrough. Real product, running inside a real Q2 environment. No slides.</p>
+        <div class="cta-group">
+            <a href="https://nuevesolutions.com/contact-us/" class="btn-primary">Book a demo</a>
+            <a href="https://nuevesolutions.com/contact-us/" class="btn-secondary">Get the integration overview →</a>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER DIVIDER ================= -->
+<div class="footer-divider"></div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="/" class="footer-logo">
+          <img src="assets/logo/logo.png" alt="Nueve">
+        </a>
+        <a href="https://www.linkedin.com/company/nueve-solutions/" target="_blank" class="linkedin-btn" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn
+        </a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.362 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          <a href="tel:512-630-0635">512-630-0635</a>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>13706 Research Blvd.,suite 304,Austin,TX 78750</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Our Solutions</h4>
+        <ul class="footer-links">
+          <li><a href="#">Automate Banking</a></li>
+          <li><a href="#">Self Service CDs</a></li>
+          <li><a href="#">Refer a Friend</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="#">Careers</a></li>
+          <li><a href="https://nuevesolutions.com/contact-us/">Contact us</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="copyright-bar">
+    <div class="container">
+      <p>&copy;2026 Nueve, all rights reserved</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= SCROLL TO TOP ================= -->
+<button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+  <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<!-- ================= SCRIPTS ================= -->
+<script>
+(function () {
+  "use strict";
+  var AUTOPLAY_INTERVAL = 5000;
+  var timer = null;
+  var current = 0;
+  var isAnimating = false;
+
+  var textSlides = document.querySelectorAll(".hero-slide-text");
+  var phoneImgs = document.querySelectorAll(".hero-phone-wrapper img");
+  var dots = document.querySelectorAll(".hero-dot");
+
+  function goTo(index, autoplay) {
+    if (index === current || isAnimating) return;
+    isAnimating = true;
+
+    textSlides[current].classList.remove("active");
+    textSlides[index].classList.add("active");
+
+    phoneImgs[current].classList.remove("active");
+    phoneImgs[index].classList.add("active");
+
+    dots[current].classList.remove("active");
+    dots[index].classList.add("active");
+
+    current = index;
+
+    setTimeout(function () { isAnimating = false; }, 520);
+    if (autoplay) startAutoplay();
+  }
+
+  function next() { goTo((current + 1) % 5, true); }
+
+  function startAutoplay() {
+    stopAutoplay();
+    timer = setInterval(next, AUTOPLAY_INTERVAL);
+  }
+
+  function stopAutoplay() {
+    if (timer) { clearInterval(timer); timer = null; }
+  }
+
+  dots.forEach(function (dot) {
+    dot.addEventListener("click", function () {
+      goTo(parseInt(dot.getAttribute("data-index")), true);
+    });
+  });
+
+  startAutoplay();
+})();
+</script>
+
+<script>
+(function () {
+  document.querySelectorAll('.faq-trigger').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = this.closest('.faq-item');
+      var icon = this.querySelector('.faq-icon');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function (el) {
+        el.classList.remove('open');
+        el.querySelector('.faq-icon').textContent = '+';
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        icon.textContent = '\u2212';
+      }
+    });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var btn = document.getElementById("scrollToTop");
+
+  window.addEventListener("scroll", function () {
+    if (window.scrollY > 400) {
+      btn.classList.add("visible");
+    } else {
+      btn.classList.remove("visible");
+    }
+  }, { passive: true });
+
+  btn.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+})();
+</script>
+
+<script src="js/navbar.js"></script>
+
+</body>
+</html>
