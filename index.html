@@ -1147,18 +1147,18 @@ section { padding: 60px 0; }
   gap: 20px;
 }
 .integration-card {
-  background: #ffffff;
-  padding: 24px 22px;
-  border-radius: 16px;
-  text-align: left;
+  background: #F1F8FB;
+  padding: 24px 20px;
+  border-radius: 12px;
+  text-align: center;
 }
 .integration-card .card-icon {
   width: 44px; height: 44px;
   border-radius: 10px;
-  background: #F1F8FB;
+  background: #ffffff;
   color: #3A529C;
   display: flex; align-items: center; justify-content: center;
-  margin-bottom: 14px;
+  margin: 0 auto 14px;
 }
 .integration-card h3 {
   font-size: 17px;
@@ -1260,31 +1260,6 @@ section { padding: 60px 0; }
   border-radius: 20px;
   margin: 4px 4px 0 0;
 }
-
-/* ================= MID CTA ================= */
-.mid-cta {
-  background: linear-gradient(135deg, #3A529C 0%, #2c3f7d 100%);
-  padding: 48px 0;
-}
-.mid-cta .container {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 32px;
-  flex-wrap: wrap;
-}
-.mid-cta h2 {
-  color: #ffffff;
-  font-size: 26px;
-  font-weight: 500;
-  margin: 0;
-  line-height: 1.4;
-  max-width: 640px;
-}
-.mid-cta .btn-primary { background: #ffffff; color: #3A529C; }
-.mid-cta .btn-primary:hover { background: #e6ecf5; }
-.mid-cta .btn-secondary { color: #ffffff; border-bottom-color: transparent; }
-.mid-cta .btn-secondary:hover { border-bottom-color: #ffffff; }
 
 /* ================= BACK OFFICE ================= */
 .backoffice-grid {
@@ -1482,50 +1457,6 @@ section { padding: 60px 0; }
   color: #6b7280;
   margin-top: 20px;
 }
-
-/* ================= FAQ ================= */
-.faq-section { background: #F1F8FB; }
-.faq-list {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  max-width: 900px;
-  margin: 0 auto;
-}
-.faq-item {
-  border: 1px solid #e5e7eb;
-  border-radius: 12px;
-  overflow: hidden;
-  background: #ffffff;
-  transition: background 0.3s ease;
-}
-.faq-item.open { background: #F1F8FB; }
-.faq-trigger {
-  width: 100%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 20px 24px;
-  background: transparent;
-  border: none;
-  cursor: pointer;
-  text-align: left;
-  font-size: 18px;
-  font-weight: 500;
-  color: #111827;
-  line-height: 1.5;
-}
-.faq-icon { flex-shrink: 0; font-size: 22px; color: #3A529C; margin-left: 20px; }
-.faq-body {
-  max-height: 0;
-  overflow: hidden;
-  transition: max-height 0.4s ease, padding 0.3s ease;
-  padding: 0 24px;
-  font-size: 16px;
-  line-height: 1.65;
-  color: #374151;
-}
-.faq-item.open .faq-body { max-height: 500px; padding: 0 24px 22px; }
 
 /* ================= PROOF / BE FIRST ================= */
 .case-section { background: #ffffff; }
@@ -2104,17 +2035,6 @@ section { padding: 60px 0; }
     </div>
 </section>
 
-<!-- 7. MID-PAGE CTA -->
-<section class="mid-cta">
-    <div class="container">
-        <h2>See Nueve running inside your Q2 environment. Book a 30-minute walkthrough.</h2>
-        <div class="cta-group">
-            <a href="https://nuevesolutions.com/contact-us/" class="btn-primary">Book a demo</a>
-            <a href="https://nuevesolutions.com/contact-us/" class="btn-secondary">Get the integration overview →</a>
-        </div>
-    </div>
-</section>
-
 <!-- 8. BACK OFFICE -->
 <section class="card-section">
     <div class="container">
@@ -2224,60 +2144,6 @@ section { padding: 60px 0; }
     </div>
 </section>
 
-<!-- 10. FAQ -->
-<section class="faq-section">
-    <div class="container">
-        <p class="section-eyebrow">FAQ</p>
-        <h2 class="section-title">Questions every Q2 institution should ask</h2>
-        <p class="section-desc">The five questions your evaluation team should ask any account opening vendor — and how Nueve answers them.</p>
-
-        <div class="faq-list">
-            <div class="faq-item">
-                <button class="faq-trigger">Does the solution acquire a customer, or just open an account?<span class="faq-icon">+</span></button>
-                <div class="faq-body">
-                    The best experiences combine registration, identity verification, digital banking enrollment, account opening, and initial funding into one journey — so the customer feels like they're joining your institution, not completing paperwork. Nueve is designed around that outcome, not around a form.
-                </div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-trigger">How native is the Q2 integration, really?<span class="faq-icon">+</span></button>
-                <div class="faq-body">
-                    Nueve runs inside the Q2 Digital Banking Platform shell. The account-opening flow inherits your Q2 branding, navigation, and login. There is no hand-off to a separately-hosted portal, no second login, and no separate design system for your team to maintain.
-                </div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-trigger">Which cores, KYC providers, and funding partners are supported?<span class="faq-icon">+</span></button>
-                <div class="faq-body">
-                    Core: Fiserv, Jack Henry, Corelation, and others. IDV / KYC: Persona and Alloy — your choice, swappable without rebuilding the flow. Funding: Plaid. eSign: DocuSign. If your stack includes a provider not listed, contact us — the integration architecture is modular by design.
-                </div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-trigger">Does the platform support business account opening?<span class="faq-icon">+</span></button>
-                <div class="faq-body">
-                    Yes. Consumer and business account opening run on the same platform. The business flow adds entity structure, beneficial ownership collection, business signer management, joint owners, and configurable approval routing — all on the same operational model your staff already uses.
-                </div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-trigger">How long is a typical implementation?<span class="faq-icon">+</span></button>
-                <div class="faq-body">
-                    A typical deployment runs 6–8 weeks from kickoff to production: weeks 1–2 configuration, 3–4 integrations, 5–6 UAT, 7–8 pilot to launch. Because Nueve runs inside your existing Q2 environment, you skip most of the digital-banking-stack setup that lengthens standalone AO deployments.
-                </div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-trigger">How do existing customers open additional accounts?<span class="faq-icon">+</span></button>
-                <div class="faq-body">
-                    Authenticated customers open additional accounts from inside the digital banking they already use. Data on file pre-populates the application, and redundant identity verification is skipped — they've already proven who they are.
-                </div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-trigger">What security and compliance certifications does Nueve hold?<span class="faq-icon">+</span></button>
-                <div class="faq-body">
-                    Nueve is engineered against SOC 2 Type II, encryption at rest and in transit, per-institution data isolation, and full audit logging. Detailed documentation available under NDA on request.
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
 <!-- 11. PROOF / BE FIRST -->
 <section class="case-section card-section">
     <div class="container">
@@ -2293,7 +2159,6 @@ section { padding: 60px 0; }
                     Extending that same proven, Q2-native engine to net-new applicants isn't a leap of faith. It's
                     the next chapter of something we've already shipped.
                 </p>
-                <a href="https://nuevesolutions.com/contact-us/" class="case-btn">Book a demo</a>
             </div>
             <div class="case-right">
                 <h3>Be the Q2 FI other Q2 FIs point to.</h3>
@@ -2305,18 +2170,6 @@ section { padding: 60px 0; }
                     <li><span class="case-tick">✓</span>The full journey inside your existing Q2 environment from day one</li>
                 </ul>
             </div>
-        </div>
-    </div>
-</section>
-
-<!-- 12. FINAL CTA -->
-<section class="final-cta">
-    <div class="container">
-        <h2>See account opening that never leaves Q2.</h2>
-        <p>A 30-minute walkthrough. Real product, running inside a real Q2 environment. No slides.</p>
-        <div class="cta-group">
-            <a href="https://nuevesolutions.com/contact-us/" class="btn-primary">Book a demo</a>
-            <a href="https://nuevesolutions.com/contact-us/" class="btn-secondary">Get the integration overview →</a>
         </div>
     </div>
 </section>
@@ -2428,26 +2281,6 @@ section { padding: 60px 0; }
   });
 
   startAutoplay();
-})();
-</script>
-
-<script>
-(function () {
-  document.querySelectorAll('.faq-trigger').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var item = this.closest('.faq-item');
-      var icon = this.querySelector('.faq-icon');
-      var isOpen = item.classList.contains('open');
-      document.querySelectorAll('.faq-item').forEach(function (el) {
-        el.classList.remove('open');
-        el.querySelector('.faq-icon').textContent = '+';
-      });
-      if (!isOpen) {
-        item.classList.add('open');
-        icon.textContent = '\u2212';
-      }
-    });
-  });
 })();
 </script>
 
